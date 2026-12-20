@@ -63,13 +63,13 @@ const PROJECTS = [
     stack: ["C++20", "Qt 6", "QML", "CMake"],
   },
   {
-    slug: "anteaterpoker",
-    alt: "AnteaterPoker: online Texas Hold'em in C with a socket server, GTK clients and bot players.",
-    name: "AnteaterPoker",
+    slug: "stblarge-macbook",
+    alt: "STBLarge-MacBook: an SSD-streaming inference engine for Macs with limited memory.",
+    name: "STBLarge-MacBook",
     blurb:
-      "Online Texas Hold'em with Anteater house rules, written in C by a team of six: a socket server, GTK clients, and bot players.",
-    meta: "Team project · UCI EECS 22L",
-    stack: ["C", "Sockets", "GTK", "Make"],
+      "Run large models locally on a Mac by streaming weights from SSD instead of loading them all into RAM.",
+    meta: "macOS · SSD-backed model weights",
+    stack: ["Local LLMs", "SSD streaming"],
   },
   {
     slug: "agentrelay",
