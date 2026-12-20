@@ -14,12 +14,11 @@
 
 ## About
 
-I study Computer Science at UC Irvine 🐜. Most of what I build is software you install and own: native desktop apps, local-first data, and tools that still work when the Wi-Fi doesn't.
+I'm Yide (Milo) Li, a Computer Science and Mathematics student at UC Irvine. I build local-first desktop apps and developer tools, and I'm learning how to make AI inference and embedded systems run efficiently.
 
-- These days I write C++20 with Qt 6 / QML, and TypeScript on Tauri with a bit of Rust underneath.
-- I care about the boring parts too: reproducible CMake builds, CI, release packaging, and docs people actually read.
+- I work mostly in TypeScript/Tauri and C++20/Qt. I like the parts between a working prototype and a release people can use: data sync, repeatable builds, CI, and packaging.
 - Off the clock I invent board-game rules and then have to write the engine for them.
-- My internship, research and playable demos of these projects are on [my homepage](https://miloyideli.com).
+- For demos, research, and internship work, see [my homepage](https://miloyideli.com).
 
 ## Projects
 
@@ -30,6 +29,10 @@ I study Computer Science at UC Irvine 🐜. Most of what I build is software you
 <a href="https://github.com/Yide-Milo-Li/AnteaterChess-Reborn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterchess-reborn-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterchess-reborn-light.svg" alt="AnteaterChess-Reborn: an 8 by 10 chess variant with Ants and chain-capturing Anteaters. C++20, Qt 6, QML." width="49%" /></picture></a>
 <a href="https://github.com/Yide-Milo-Li/AnteaterPoker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterpoker-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterpoker-light.svg" alt="AnteaterPoker: online Texas Hold&#39;em in C with a socket server, GTK clients and bot players." width="49%" /></picture></a>
 <!-- projects:end -->
+
+**Also working on:** [PocketPet](https://github.com/PocketPet-Team/PocketPet), a team project exploring how to keep a BLE virtual pet in sync across devices without wasting battery.
+
+**Latest release:** [LeetCode Tracker v1.7.0](https://github.com/Yide-Milo-Li/LeetCode-Tracker/releases/tag/v1.7.0) adds local handling for simple lookups and slash commands for hints and practice review.
 
 ## Stack
 
