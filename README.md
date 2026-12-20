@@ -27,7 +27,7 @@ I'm Yide (Milo) Li, a Computer Science and Mathematics student at UC Irvine. I b
 <a href="https://github.com/Yide-Milo-Li/AgentRelay"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/agentrelay-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/agentrelay-light.svg" alt="AgentRelay: a self-hosted prompt relay that hands tasks between devices and coding agents over MCP." width="49%" /></picture></a>
 
 <a href="https://github.com/Yide-Milo-Li/AnteaterChess-Reborn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterchess-reborn-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/anteaterchess-reborn-light.svg" alt="AnteaterChess-Reborn: an 8 by 10 chess variant with Ants and chain-capturing Anteaters. C++20, Qt 6, QML." width="49%" /></picture></a>
-<a href="https://github.com/Yide-Milo-Li/STBLarge-MacBook"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/stblarge-macbook-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/stblarge-macbook-light.svg" alt="STBLarge-MacBook: an SSD-streaming inference engine for Macs with limited memory." width="49%" /></picture></a>
+<a href="https://github.com/Yide-Milo-Li/STBLarge-MacBook/tree/feat/metal-apple-silicon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/stblarge-macbook-dark.svg" /><img src="https://raw.githubusercontent.com/Yide-Milo-Li/Yide-Milo-Li/output/stblarge-macbook-light.svg" alt="STBLarge-MacBook: Apple Silicon Metal backend for SSD-streaming LLM inference." width="49%" /></picture></a>
 <!-- projects:end -->
 
 **Also working on:** [PocketPet](https://github.com/PocketPet-Team/PocketPet), a team project exploring how to keep a BLE virtual pet in sync across devices without wasting battery.
@@ -39,6 +39,8 @@ I'm Yide (Milo) Li, a Computer Science and Mathematics student at UC Irvine. I b
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,c,py,ts,react,rust,tauri,qt,cmake,sqlite,linux,git&perline=12" alt="C++, C, Python, TypeScript, React, Rust, Tauri, Qt, CMake, SQLite, Linux, Git" />
 </p>
+
+**GPU & Inference:** Metal (Apple Silicon)
 
 ## Activity
 
