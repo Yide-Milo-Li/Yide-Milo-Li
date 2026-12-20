@@ -64,12 +64,13 @@ const PROJECTS = [
   },
   {
     slug: "stblarge-macbook",
-    alt: "STBLarge-MacBook: an SSD-streaming inference engine for Macs with limited memory.",
+    alt: "STBLarge-MacBook: Apple Silicon Metal backend for SSD-streaming LLM inference.",
     name: "STBLarge-MacBook",
+    branch: "feat/metal-apple-silicon",
     blurb:
       "Run large models locally on a Mac by streaming weights from SSD instead of loading them all into RAM.",
     meta: "macOS · SSD-backed model weights",
-    stack: ["Local LLMs", "SSD streaming"],
+    stack: ["Metal", "Apple Silicon", "SSD Streaming"],
   },
   {
     slug: "agentrelay",
@@ -383,7 +384,7 @@ function projectGridMarkdown(ordered) {
   const card = (p) => {
     const picture = `<picture><source media="(prefers-color-scheme: dark)" srcset="${OUTPUT_URL}/${p.slug}-dark.svg" /><img src="${OUTPUT_URL}/${p.slug}-light.svg" alt="${escapeXml(p.alt)}" width="49%" /></picture>`;
     // Coming-soon repos are private, so a link would only lead visitors to a 404.
-    return p.comingSoon ? picture : `<a href="https://github.com/${USER}/${p.name}">${picture}</a>`;
+    return p.comingSoon ? picture : `<a href="https://github.com/${USER}/${p.name}${p.branch ? `/tree/${p.branch.split("/").map(encodeURIComponent).join("/")}` : ""}">${picture}</a>`;
   };
   const rows = [];
   for (let i = 0; i < ordered.length; i += 2) rows.push(ordered.slice(i, i + 2).map(card).join("\n"));
